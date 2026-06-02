@@ -61,6 +61,7 @@
             "@types/node": "^20.10.0",
             "@vitejs/plugin-react-swc": "^3.10.2",
             "concurrently": "^10.0.1",
+            "gh-pages": "^6.3.0",
             "tsx": "^4.22.4",
             "vite": "6.3.5"
       },
@@ -68,6 +69,7 @@
             "dev": "vite",
             "dev:server": "tsx watch server/index.ts",
             "dev:all": "concurrently -n \"frontend,backend\" -c \"cyan,green\" \"npm run dev\" \"npm run dev:server\"",
-            "build": "vite build"
+            "build": "vite build",
+            "deploy": "gh-pages -d build"
       }
 }
